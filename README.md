@@ -22,7 +22,7 @@ A 4-page Power BI dashboard testing whether earnings, profit, assets, liabilitie
 - **Price returns (Apr 2016 to Nov 2026, adjusted close):** Nestle India +420%, Marico +333%, Hindustan Unilever +174%, ITC +98%, Dabur +72%.
 - **Earnings growth is a weak guide to the price in the same year.** EPS and price moved the same way in about 56% of years for Dabur, HUL and ITC, about 75% for Nestle and about 89% for Marico.
 - **Valuation explains much of the gap.** Nestle traded at 62 to 90 times earnings and ITC at 13 to 32. P/E fell for four of the five companies between FY2021 and FY2026 (Marico is the exception), so prices lagged earnings in several years.
-- **Balance-sheet growth did not predict the price**Balance-sheet growth did not predict the price.** Dabur's assets grew in eight of nine years (up to 16%), yet its price fell in four of nine years. Dabur, HUL, ITC and Nestle all carry little debt (debt-to-equity under 0.3).
+- **Balance-sheet growth did not predict the price.** Dabur's assets grew in eight of nine years (up to 16%), yet its price fell in four of nine years. Dabur, HUL, ITC and Nestle all carry little debt (debt-to-equity under 0.3).
 - **One-offs distort the picture.** ITC FY2025 and HUL FY2026 profits appear to include demerger-related gains. Excluding those years lifts their match rates from 56% to about 63%.
 
 ## Dashboard pages
