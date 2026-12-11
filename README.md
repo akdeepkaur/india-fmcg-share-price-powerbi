@@ -16,7 +16,7 @@ A 4-page Power BI dashboard testing whether earnings, profit, assets, liabilitie
 ![What moves the price?](screenshots/03_what_moves_the_price.png)
 
 ### 4. Insights and Notes
-![Insights and Notes](screenshots/04_insights_and_notes.png)
+![Insights and Notes](screenshots/04_insight_and_notes.png)
 
 ## Key findings
 - **Price returns (Apr 2016 to Nov 2026, adjusted close):** Nestle India +420%, Marico +333%, Hindustan Unilever +174%, ITC +98%, Dabur +72%.
