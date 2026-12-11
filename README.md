@@ -7,16 +7,16 @@ A 4-page Power BI dashboard testing whether earnings, profit, assets, liabilitie
 ## Dashboard preview
 
 ### 1. Overview
-![Overview](01_overview.png)
+![Overview](screenshots/01_overview.png)
 
 ### 2. Company Deep Dive
-![Company Deep Dive](02_company_deep_dive.png)
+![Company Deep Dive](screenshots/02_company_deep_dive.png)
 
 ### 3. What moves the price?
-![What moves the price?](03_what_moves_the_price.png)
+![What moves the price?](screenshots/03_what_moves_the_price.png)
 
 ### 4. Insights and Notes
-![Insights and Notes](04_insights_and_notes.png)
+![Insights and Notes](screenshots/04_insights_and_notes.png)
 
 ## Key findings
 - **Price returns (Apr 2016 to Nov 2026, adjusted close):** Nestle India +420%, Marico +333%, Hindustan Unilever +174%, ITC +98%, Dabur +72%.
